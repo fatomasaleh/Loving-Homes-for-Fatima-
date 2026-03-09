@@ -1,0 +1,76 @@
+<html lang="en"> 
+
+<head> 
+    <link rel="shortcut icon" href="images/hole in one logo.png" type="image/x-icon">
+
+    <meta charset="UTF-8"> 
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+    <title>الصفحة الرئيسية|منتجع هول ان ون </title>  <script>
+        function gosearch() {
+            var searchword=document.getElementById('search').value;
+            if(searchword == "")
+            alert("enter search word");
+        else
+        window.location="https://www.google.com/search?q="+searchword;}
+
+        function changclr() {
+        document.body.style.backgroundColor=document.getElementById('color').value;
+    }  
+    </script>
+    <style>
+        dt{
+            margin-top:8px;
+        }
+    </style>
+</head>
+<body style="background-color:rgb(192, 255, 179);">
+    <table align="right" border="2" style="border-color: #032c2c;border-radius: 10px;border-style: double;">
+        <tr>
+            <td > <input type="button" value="بحث" onclick="gosearch()" style="border-radius: 10px;margin-top: 5px;background-color: rgb(3, 43, 43);color: aliceblue;">
+
+                <input type="text" id="search" placeholder="ادخل ما تريد ان تبحث عنه" style="text-align: right;">
+          
+          </td>
+        
+            <td>    <input type="color" id="color" oninput="changclr()"></td>
+        </tr>
+    </table>
+   
+</head> 
+<body> 
+<h2 style="text-align: center;margin: 10px;padding:25px;background-color:rgb(192, 255, 179);;color: rgb(1, 10, 17);">الصفحة الرئيسية</h2>
+<table border="1" style="width: 100%;height: 100%;color: rgb(3, 18, 31);"> 
+<tr>         
+    <td style="text-align: center;width:20%;vertical-align: top;background-color: rgb(192, 255, 179);, 0.671);"> 
+            <br><br> 
+         <dl> 
+             <dt><a title="go to page users" href="about.html" target="frame"><b style="color: rgb(5, 32, 56);23px;font-size: 23px;font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif">نبذة عنا  </b></a></dt> 
+             <dt><a title="go to page gallary" href="الحزم.html" target="frame"><b style="color: rgb(5, 24, 41);font-size: 23px;font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif"> الحزم </b></a></dt> 
+             <dt><a title="Exit the page" href="المرافق المقدمة.html" target="frame"><b style="color: rgb(3, 25, 44);font-size: 23px;font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif">الخدمات المقدمة والمرافق  </b></a></dt> 
+             <dt><a title="Exit the page" href="متجر المحترفين.html" target="frame"><b style="color: rgb(3, 25, 44);font-size: 23px;font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif"> متجر المحترفين </b></a></dt> 
+             <dt><a title="Exit the page" href="ملاعب جولف.html" target="frame"><b style="color: rgb(3, 25, 44);font-size: 23px;font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif">ملاعب الجولف </b></a></dt> 
+         <dt><a title="Exit the page" href="contact.html" target="frame"><b style="color: rgb(3, 25, 44);font-size: 23px;font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif">تواصل معنا </b></a></dt> 
+        </dl> 
+
+    </td> 
+
+ 
+
+    <td style="text-align: center;">  
+
+        <iframe name="frame" style=";width:100%;height: 100%;"></iframe> 
+
+    </td> 
+
+</tr> 
+
+</table> 
+
+</body> 
+
+</html> 
+
+ 
+
+ 
